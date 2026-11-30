@@ -1,0 +1,9 @@
+version: 2
+
+sources:
+ - name: raw
+   desription: ข้อมูล Northwind ที่โหลดจาก CSV
+   schema: raw
+   tables:
+   - name: suppliers
+     desription: ผู้จำหน่ายสินค้า 
