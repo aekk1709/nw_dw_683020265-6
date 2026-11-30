@@ -1,4 +1,4 @@
-# เกณฑ์การแปลงข้อมูล (Transform criteria)
+ # เกณฑ์การแปลงข้อมูล (Transform criteria)
 
 เกณฑ์มี 2 ชนิด
 
