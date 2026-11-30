@@ -10,3 +10,7 @@ sources:
  
    - name : customer
      description: ลูกค้า 
+   - name : shippers
+     description: บริษัทขนส่ง
+   - name : employees
+     description: พนักงาน    
