@@ -1,0 +1,30 @@
+version: 2
+
+models:
+  - name: dim_customer
+    colums:
+      - name: customer_key
+        data_tests: [unique, not_null]
+      - name: customer_id
+        data_tests: [unique, not_null]  
+
+
+  - name: dim_employee
+    colums:
+      - name: employee_key
+        data_tests: [unique, not_null]
+      - name: employee_id
+        data_tests: [unique, not_null]  
+
+  - name: dim_product
+    colums:
+      - name: product_key
+        data_tests: [unique, not_null]
+      - name: product_id
+        data_tests: [unique, not_null]                  
+
+  - name: dim_date
+    colums:
+      - name: date_key
+        data_tests: [unique, not_null]
+            
